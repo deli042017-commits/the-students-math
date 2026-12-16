@@ -1,0 +1,24 @@
+{
+  "name": "The Students Matematika",
+  "short_name": "The Students",
+  "lang": "id",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#d7c6fb",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "algo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "algo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
